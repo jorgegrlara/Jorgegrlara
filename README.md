@@ -32,3 +32,12 @@ Markdown
 ---
 
 ## 📬 ¡Conectemos!
+
+Si te interesa conversar sobre calidad de software, metodologías ágiles o conocer más sobre mis reportes de bugs:
+
+* 💼 **LinkedIn:** https://www.linkedin.com/in/jorgegrlara/
+* 📩 **Correo:** jorgegrlara@gmail.com
+
+---
+
+![Banner de QA de Jorge Lara](./images/tu-banner.png)
